@@ -1,0 +1,14 @@
+data/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.py[cod]
+*.gz
+*.zip
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
